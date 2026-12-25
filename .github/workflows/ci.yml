@@ -1,0 +1,19 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sha256sum -c --quiet SHA256SUMS
+      - run: pip install -r requirements.txt
+      - run: python -B validate.py
+      - run: python figures.py
+      - run: python test.py
+      - run: python -B stage1/circuit_surrogate.py

@@ -1,0 +1,14 @@
+n 243
+Ridge dB cv {'curve_MAE': 2.138, 'R2': 0.462, 'band_worst_MAE': 1.866} test {'curve_MAE': 2.14, 'R2': 0.46, 'band_worst_MAE': 1.802} 0
+k-nearest neighbours dB cv {'curve_MAE': 1.823, 'R2': 0.557, 'band_worst_MAE': 1.418} test {'curve_MAE': 1.776, 'R2': 0.608, 'band_worst_MAE': 1.375} 0
+Random forest dB cv {'curve_MAE': 1.75, 'R2': 0.603, 'band_worst_MAE': 1.405} test {'curve_MAE': 1.606, 'R2': 0.66, 'band_worst_MAE': 1.246} 2
+Extra trees dB cv {'curve_MAE': 1.593, 'R2': 0.65, 'band_worst_MAE': 1.323} test {'curve_MAE': 1.461, 'R2': 0.732, 'band_worst_MAE': 1.265} 2
+Gradient boosting dB cv {'curve_MAE': 1.785, 'R2': 0.585, 'band_worst_MAE': 1.222} test {'curve_MAE': 1.673, 'R2': 0.635, 'band_worst_MAE': 1.315} 14
+Support vector dB cv {'curve_MAE': 1.427, 'R2': 0.695, 'band_worst_MAE': 1.087} test {'curve_MAE': 1.379, 'R2': 0.719, 'band_worst_MAE': 1.224} 2
+Gaussian process dB cv {'curve_MAE': 1.099, 'R2': 0.769, 'band_worst_MAE': 0.79} test {'curve_MAE': 0.939, 'R2': 0.848, 'band_worst_MAE': 0.786} 3
+Neural network dB cv {'curve_MAE': 1.08, 'R2': 0.81, 'band_worst_MAE': 0.773} test {'curve_MAE': 0.918, 'R2': 0.856, 'band_worst_MAE': 0.751} 2
+Ridge gamma cv {'curve_MAE': 3.319, 'R2': -0.323, 'band_worst_MAE': 2.246} test {'curve_MAE': 3.513, 'R2': -0.59, 'band_worst_MAE': 2.574} 0
+Extra trees gamma cv {'curve_MAE': 1.658, 'R2': 0.657, 'band_worst_MAE': 1.397} test {'curve_MAE': 1.522, 'R2': 0.698, 'band_worst_MAE': 1.323} 2
+Support vector gamma cv {'curve_MAE': 1.81, 'R2': 0.49, 'band_worst_MAE': 1.057} test {'curve_MAE': 1.871, 'R2': 0.449, 'band_worst_MAE': 1.182} 0
+Gaussian process gamma cv {'curve_MAE': 1.732, 'R2': 0.597, 'band_worst_MAE': 1.333} test {'curve_MAE': 1.472, 'R2': 0.662, 'band_worst_MAE': 1.072} 5
+Neural network gamma cv {'curve_MAE': 1.136, 'R2': 0.786, 'band_worst_MAE': 0.693} test {'curve_MAE': 1.03, 'R2': 0.834, 'band_worst_MAE': 0.698} 4
