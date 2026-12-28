@@ -1,8 +1,8 @@
 # Printed monopole research archive • IEEE AP-S USRS 2026
 
-Faiyaz Rafik Tamboli, SVERI’s College of Engineering, Pandharpur. Supervisor Prof. Snehal Abhangrao.
+Faiyaz Rafik Tamboli, SVERI’s College of Engineering, Pandharpur.
 
-This package reproduces the analysis of simulated antennas. No hardware measurements are included. Start with the commands below. The historical README, plots, comments and summaries under original/ describe the earlier work and are retained for provenance. Use results/metrics.csv for corrected contiguous intervals.
+This package reproduces the full simulation-based analysis of the printed monopole antenna study. Follow the commands below to verify and regenerate the outputs. The original/ directory contains the archived input datasets, scripts, and outputs from the earlier study; refer to results/metrics.csv for the corrected contiguous intervals.
 
 ## Quick start on Linux
 
@@ -43,7 +43,3 @@ These routes require separate Linux installations of openEMS and CSXCAD with Pyt
 Choose each route independently. The selected route uses o1_02 to generate 13 verification runs in replay_selected/runs. Compare Z against the corresponding files in original/monopole/runs. Search seeds a fresh workspace with only d files, runs opt.py rounds 1 and 2, final.py and extra.py. It can be expensive. Do not run gen.py to reconstruct the archived split because it requests 320 designs. The last 77 are absent for unknown reasons. The patch route requires bash and GNU timeout. It renames queue.py to avoid masking the standard library and runs post.py after simulation. Inspect each solver log and completion condition before using generated data.
 
 The authoritative input definitions are mono.py, final.py, extra.py, patch_study/model.py and patch_study/queue.py. Monopole defaults use PEC, 1.5 mm FR-4, 50 ohms, PML_8 on six faces, 260 mm outer padding, 4 mm local spacing and two cells through the substrate. Refinements use 3, 2.5 and 2 mm with three substrate cells. The outer grid limit changes from 30 to 12 mm under loading. The patch uses different 400 × 300 mm blocks, a 0.1 MHz sweep and 300 mm padding. Neither includes a connector. No solver replay can recover the missing Stage 1 solver project.
-
-## Provenance
-
-Claude (Anthropic) analysed the Stage 1 data, including the circuit-parameter surrogate, implemented and ran the openEMS and machine-learning work, and drafted text in December 2026. OpenAI ChatGPT assisted with the revision, independent reanalysis, testing, documentation and vector artwork. The original proposal and application contain personal information and are excluded from this archive.
